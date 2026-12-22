@@ -1,0 +1,70 @@
+[
+  {
+    "id": "r1",
+    "name": "Биохимический анализ крови",
+    "sampleCount": 48,
+    "isCompleted": true,
+    "researcherIds": [
+      "e1"
+    ],
+    "createdAt": "2026-10-05",
+    "status": "Завершено"
+  },
+  {
+    "id": "r2",
+    "name": "Посев на чувствительность к антибиотикам",
+    "sampleCount": 20,
+    "isCompleted": false,
+    "researcherIds": [
+      "e2",
+      "e5"
+    ],
+    "createdAt": "2026-11-12",
+    "status": "В процессе"
+  },
+  {
+    "id": "r3",
+    "name": "Генотипирование штаммов гриппа",
+    "sampleCount": 96,
+    "isCompleted": false,
+    "researcherIds": [
+      "e3",
+      "e2"
+    ],
+    "createdAt": "2026-12-01",
+    "status": "В процессе"
+  },
+  {
+    "id": "r4",
+    "name": "Токсикологический анализ воды",
+    "sampleCount": 15,
+    "isCompleted": true,
+    "researcherIds": [
+      "e4"
+    ],
+    "createdAt": "2026-09-18",
+    "status": "Завершено"
+  },
+  {
+    "id": "r5",
+    "name": "Определение уровня антител",
+    "sampleCount": 64,
+    "isCompleted": false,
+    "researcherIds": [
+      "e5"
+    ],
+    "createdAt": "2026-12-15",
+    "status": "В ожидании"
+  },
+  {
+    "id": "r6",
+    "name": "ПЦР-скрининг респираторных инфекций",
+    "sampleCount": 120,
+    "isCompleted": false,
+    "researcherIds": [
+      "e3"
+    ],
+    "createdAt": "2026-12-20",
+    "status": "В ожидании"
+  }
+]

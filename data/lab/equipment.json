@@ -1,0 +1,38 @@
+[
+  {
+    "id": "q1",
+    "name": "Микроскоп бинокулярный",
+    "inventoryNumber": "LAB-0001",
+    "condition": "Исправно"
+  },
+  {
+    "id": "q2",
+    "name": "Центрифуга лабораторная",
+    "inventoryNumber": "LAB-0002",
+    "condition": "Исправно"
+  },
+  {
+    "id": "q3",
+    "name": "ПЦР-амплификатор",
+    "inventoryNumber": "LAB-0003",
+    "condition": "Требует обслуживания"
+  },
+  {
+    "id": "q4",
+    "name": "Спектрофотометр",
+    "inventoryNumber": "LAB-0004",
+    "condition": "Исправно"
+  },
+  {
+    "id": "q5",
+    "name": "Автоклав",
+    "inventoryNumber": "LAB-0005",
+    "condition": "В ремонте"
+  },
+  {
+    "id": "q6",
+    "name": "Термостат суховоздушный",
+    "inventoryNumber": "LAB-0006",
+    "condition": "Исправно"
+  }
+]
