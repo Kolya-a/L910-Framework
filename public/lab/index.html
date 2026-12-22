@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лаборатория</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<aside><a class="back" href="/">← Все проекты</a><b class="logo">⚗️ Лаборатория</b><nav id="nav"></nav></aside>
+<main>
+  <header><h1 id="title"></h1><button id="add" class="primary"></button></header>
+  <div id="filters"><input id="search" type="search" placeholder="Поиск по названию или имени" aria-label="Поиск">
+    <select id="status" aria-label="Статус"><option value="">Все статусы</option><option>В ожидании</option><option>В процессе</option><option>Завершено</option></select></div>
+  <div id="view"></div>
+</main>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status"></div>
+<script src="/lab/app.js"></script>
+</body>
+</html>
