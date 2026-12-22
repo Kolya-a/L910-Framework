@@ -1,0 +1,4 @@
+[
+  { "id": "t1", "accountId": "a1", "type": "deposit", "amount": 15000, "date": "2024-02-10T10:00:00.000Z" },
+  { "id": "t2", "accountId": "a2", "type": "deposit", "amount": 500, "date": "2025-06-01T10:00:00.000Z" }
+]

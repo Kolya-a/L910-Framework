@@ -1,0 +1,4 @@
+[
+  { "id": "a1", "clientId": "c1", "balance": 15000, "currency": "RUB", "isBlocked": false, "cards": ["**** 1234"], "openedAt": "2024-02-10" },
+  { "id": "a2", "clientId": "c2", "balance": 500, "currency": "USD", "isBlocked": false, "cards": [], "openedAt": "2025-06-01" }
+]

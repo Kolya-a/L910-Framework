@@ -1,0 +1,4 @@
+[
+  { "id": "c1", "name": "Иван Иванов", "email": "ivan@mail.ru", "age": 30, "isActive": true, "phones": ["+7 900 000-00-01"], "registeredAt": "2024-02-10" },
+  { "id": "c2", "name": "Мария Петрова", "email": "maria@mail.ru", "age": 27, "isActive": true, "phones": [], "registeredAt": "2025-06-01" }
+]
