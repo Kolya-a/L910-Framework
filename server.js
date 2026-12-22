@@ -3,6 +3,7 @@ import { Application } from './framework/application.js';
 import { bodyParser } from './framework/body-parser.js';
 import { serveStatic } from './framework/static.js';
 import bank from './projects/bank.js';
+import theater from './projects/theater.js';
 import lab from './projects/lab.js';
 
 const app = new Application();
@@ -20,6 +21,7 @@ app.use(serveStatic(fileURLToPath(new URL('./public', import.meta.url))));
 app.use(bodyParser());
 
 app.use('/api/bank', bank);
+app.use('/api/theater', theater);
 app.use('/api/lab', lab);
 
 app.listen(PORT, () => console.log(`Сервер: http://localhost:${PORT}`));

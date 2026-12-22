@@ -1,0 +1,26 @@
+[
+  {
+    "id": "p1",
+    "title": "Гамлет",
+    "author": "Уильям Шекспир",
+    "duration": 165,
+    "isPremiere": false,
+    "premiereDate": "2023-10-14T19:00:00.000Z",
+    "genres": [
+      "драма",
+      "трагедия"
+    ]
+  },
+  {
+    "id": "p2",
+    "title": "Ревизор",
+    "author": "Николай Гоголь",
+    "duration": 130,
+    "isPremiere": true,
+    "premiereDate": "2025-03-21T18:30:00.000Z",
+    "genres": [
+      "комедия",
+      "сатира"
+    ]
+  }
+]
