@@ -1,0 +1,9 @@
+{
+  "name": "l910-framework",
+  "version": "1.0.0",
+  "description": "Самописный веб-фреймворк на Node.js и три API: банк, театр, лаборатория",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
