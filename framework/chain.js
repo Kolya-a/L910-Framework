@@ -1,5 +1,3 @@
-// Выполняет обработчики по очереди. Любая ошибка (throw, отклонённый промис,
-// next(error)) попадает в onError, поэтому сервер не падает.
 export function runChain(stack, req, res, onError) {
   const dispatch = (index) => {
     let called = false;
