@@ -4,7 +4,6 @@ const STATUSES = ['В ожидании', 'В процессе', 'Заверше�
 let page = 'home';
 let db = { researches: [], employees: [], equipment: [] };
 
-// Экранирование пользовательских данных (защита от XSS)
 const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const date = (v) => new Date(v).toLocaleDateString('ru-RU');
 const names = (ids) => ids.map((id) => db.employees.find((e) => e.id === id)?.name).filter(Boolean).join(', ') || 'не назначены';
