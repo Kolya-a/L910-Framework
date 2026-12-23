@@ -9,13 +9,6 @@ export function findById(items, id, message = 'Запись не найдена'
   return item;
 }
 
-/**
- * Регистрирует GET, POST, PUT, PATCH, DELETE для одной сущности.
- * fields    - { поле: [проверка, сообщение] }, лишние поля отбрасываются
- * dateField - дата создания; если не передана, подставляется автоматически
- * prepare   - дополнительные проверки и вычисляемые поля
- * afterSave, beforeRemove, afterRemove - связи между сущностями
- */
 export function crud(router, path, options) {
   const { file, fields, dateField, prepare, afterSave, beforeRemove, afterRemove } = options;
 
@@ -55,8 +48,7 @@ export function crud(router, path, options) {
     const old = findById(items, req.params.id);
     const data = validate(req.body, partial);
     await prepare?.(data, old);
-    // PUT заменяет запись целиком и идемпотентен.
-    // PATCH намеренно не идемпотентен: каждый вызов увеличивает revision.
+
     const item = partial
       ? { ...old, ...data, revision: (old.revision || 0) + 1, updatedAt: new Date().toISOString() }
       : { id: old.id, [dateField]: old[dateField], ...data };
