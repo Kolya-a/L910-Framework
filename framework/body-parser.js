@@ -1,6 +1,4 @@
 import { HttpError } from './errors.js';
-
-// Аналог body-parser: читает поток запроса по частям и разбирает JSON
 export function bodyParser(limit = 1e6) {
   return async (req, res, next) => {
     if (!['POST', 'PUT', 'PATCH'].includes(req.method)) return next();
