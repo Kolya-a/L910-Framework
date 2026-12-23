@@ -3,7 +3,7 @@ import { HttpError } from '../framework/errors.js';
 
 const DATA = new URL('../data/', import.meta.url);
 
-// name - путь без расширения, например "bank/clients"
+
 export async function read(name) {
   try {
     return JSON.parse(await readFile(new URL(`${name}.json`, DATA), 'utf8'));
@@ -13,7 +13,7 @@ export async function read(name) {
   }
 }
 
-// Запись через временный файл: при сбое основной файл не повредится
+
 export async function write(name, data) {
   try {
     const tmp = new URL(`${name}.json.tmp`, DATA);
@@ -25,7 +25,7 @@ export async function write(name, data) {
   }
 }
 
-// Все изменения идут по очереди, чтобы параллельные запросы не затирали друг друга
+
 let queue = Promise.resolve();
 export function locked(task) {
   const result = queue.then(task);
