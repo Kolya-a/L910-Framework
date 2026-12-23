@@ -25,7 +25,6 @@ export class Router {
     return this;
   }
 
-  // Подключает маршруты другого роутера под общим префиксом
   mount(prefix, router) {
     for (const route of router.routes) {
       this.routes.push({ ...route, parts: [...split(prefix), ...route.parts] });
@@ -33,7 +32,6 @@ export class Router {
     return this;
   }
 
-  // Сегмент ":id" попадает в params.id
   match(method, path) {
     const parts = split(path);
     const route = this.routes.find((r) =>
