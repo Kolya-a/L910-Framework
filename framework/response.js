@@ -1,4 +1,3 @@
-// Добавляет к стандартному res методы status(), send(), json()
 export function enhanceResponse(res) {
   res.status = (code) => {
     res.statusCode = code;
