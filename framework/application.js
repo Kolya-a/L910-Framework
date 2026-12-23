@@ -25,8 +25,6 @@ export class Application extends EventEmitter {
       };
     }
   }
-
-  // use(fn) добавляет middleware, use('/prefix', router) подключает роутер
   use(first, router) {
     if (typeof first === 'function') this.middlewares.push(first);
     else this.router.mount(first, router);
@@ -61,8 +59,6 @@ export class Application extends EventEmitter {
     } catch (error) {
       return fail(error);
     }
-
-    // Маршрутизатор - последнее звено цепочки
     const route = (req, res) => {
       const found = this.router.match(req.method, req.path);
       if (!found) throw new HttpError(404, 'Маршрут не найден');
