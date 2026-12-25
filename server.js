@@ -5,6 +5,7 @@ import { serveStatic } from './framework/static.js';
 import bank from './projects/bank.js';
 import theater from './projects/theater.js';
 import lab from './projects/lab.js';
+import museum from './projects/museum.js';
 
 const app = new Application();
 const PORT = process.env.PORT || 3000;
@@ -23,5 +24,6 @@ app.use(bodyParser());
 app.use('/api/bank', bank);
 app.use('/api/theater', theater);
 app.use('/api/lab', lab);
+app.use('/api/museum', museum);
 
 app.listen(PORT, () => console.log(`Сервер: http://localhost:${PORT}`));
