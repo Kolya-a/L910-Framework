@@ -1,0 +1,18 @@
+[
+  {
+    "id": "g1",
+    "name": "Анна Смирнова",
+    "experience": 8,
+    "isAvailable": true,
+    "languages": ["русский", "английский"],
+    "hiredAt": "2018-03-01T00:00:00.000Z"
+  },
+  {
+    "id": "g2",
+    "name": "Олег Кузнецов",
+    "experience": 3,
+    "isAvailable": false,
+    "languages": ["русский", "французский"],
+    "hiredAt": "2023-09-15T00:00:00.000Z"
+  }
+]

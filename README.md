@@ -1,6 +1,6 @@
 # L910-Framework
 
-Самописный веб-фреймворк на Node.js (аналог Express) и три приложения на нём: банк, театр, лаборатория.
+Самописный веб-фреймворк на Node.js (аналог Express) и четыре приложения на нём: банк, театр, лаборатория, музей.
 Внешних зависимостей нет.
 
 ## Запуск
@@ -16,7 +16,7 @@
 - `framework/` - `application.js` (сервер, обработка ошибок), `router.js`, `chain.js` (цепочка middleware),
   `request.js`, `response.js`, `body-parser.js`, `static.js`, `errors.js`
 - `shared/` - `crud.js` (общие CRUD-маршруты), `store.js` (JSON-файлы), `validate.js`
-- `projects/` - маршруты и правила трёх приложений
+- `projects/` - маршруты и правила четырёх приложений
 - `data/` - JSON-файлы каждого приложения
 - `public/` - главная страница и интерфейсы
 
@@ -26,6 +26,7 @@
 | `/api/bank` | `/clients`, `/accounts` | GET `/transactions`, POST `/transactions/deposit`, `/transactions/withdraw` |
 | `/api/theater` | `/performances`, `/halls` | |
 | `/api/lab` | `/researches`, `/employees` | GET `/equipment` |
+| `/api/museum` | `/exhibits`, `/guides` | |
 
 | Метод | Путь | Действие |
 |---|---|---|
@@ -50,6 +51,8 @@
 | halls | name | capacity | hasBalcony | openedAt | equipment |
 | researches | name, status | sampleCount | isCompleted (из status) | createdAt | researcherIds |
 | employees | name | age | isActive | hiredAt | specialization |
+| exhibits | title, author | year (отрицательный - до н. э.) | isOnDisplay | acquiredAt | materials |
+| guides | name | experience | isAvailable | hiredAt | languages |
 
 ## Связи
 - Клиента со счетами удалить нельзя (409).
